@@ -1,0 +1,35 @@
+#info,#indexBox{width:min(460px,94vw);max-height:88dvh;overscroll-behavior:contain}
+#info h2,#indexBox h2{margin:14px 0}
+#quality,#stoneList,#findStone{display:block;width:100%;font:16px system-ui;padding:10px;margin:8px 0;border:1px solid #658384;border-radius:6px;color:#0b3539;background:#f1f7f5}
+#info,#indexBox{background:#fcfaf2;color:#123635}
+#info small,#indexBox small,#info button.close,#indexBox button.close{color:#164846}
+#info .primary,#indexBox .primary{background:#154b47;color:white;min-height:44px}
+#indexBox #indexForm{display:block;background:none;box-shadow:none;position:static;width:auto;height:auto;padding:0}
+#stoneList option{padding:6px}
+:focus-visible{outline:3px solid #ed9935;outline-offset:2px}
+#library aside,#glass{overscroll-behavior:contain}
+@media(max-width:850px),(pointer:coarse){
+ #view{user-select:none;-webkit-user-select:none}
+ #detail .close,dialog .close,.tools button,.pad button,#settings{min-width:40px;min-height:40px}
+ .hill #signal button{min-width:42px;min-height:42px}
+ #query{min-width:0}
+ #detail .angles button{min-height:38px}
+ header nav button{min-height:38px;white-space:nowrap}
+}
+@media(max-width:440px){
+ header,.glass header{padding:6px 8px;gap:3px}
+ header svg{display:none}
+ header h1,.hill header h1{font-size:clamp(15px,4.7vw,20px)}
+ header nav{padding:2px;gap:0}
+ header nav button,.hill header nav button{font-size:clamp(10px,3vw,12px);padding:7px 3px}
+ #settings{font-size:12px;padding:6px}
+}
+@media(max-height:525px) and (orientation:landscape){
+ header,.glass header{height:54px;flex-wrap:nowrap;padding:4px 8px}
+ header nav{order:0;width:auto}
+ header>div,header svg{display:none}
+ main,.glass main{height:calc(100dvh - 54px)}
+ .hill #signal{bottom:8px}
+ .hill #notice{display:none}
+ .hill #detail,#detail{width:36%;top:56px;max-height:calc(100% - 56px);bottom:auto}
+}
