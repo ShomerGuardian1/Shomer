@@ -1,0 +1,42 @@
+#archive,#scan,#readout,.glass #tour,.glass #compass,.glass #notice,.glass #summer,.glass .hint{display:none}
+.glass{--ice:#7aeeff;--edge:1px solid #87e2ff42;background:#020b18;color:#def6ff}
+.glass header{background:linear-gradient(110deg,#08192b,#0b2436 63%,#071320);border-bottom:var(--edge);height:74px}
+.glass main{height:calc(100dvh - 74px);background:radial-gradient(ellipse at 64% 38%,#0b4458,#062337 54%,#020d1d 95%)}
+.glass header svg{stroke:var(--ice)}.glass header b,.glass small,.glass header>button{color:var(--ice)}
+.glass nav,.glass form,.glass .tools,.glass #detail,.glass #labels,.glass #scan,.glass #archive,.glass #readout{background:#071e30db;border:var(--edge);backdrop-filter:blur(16px);box-shadow:inset 0 1px #cafaff12,0 6px 28px #0002;border-radius:5px}
+.glass button:hover,.glass button.on,.glass .primary,.glass #labels.on,.glass #scan.on{color:#c6faff;background:#16536b;box-shadow:inset 0 0 0 1px #6ce4ff66}
+.glass #view{background:linear-gradient(115deg,#60cfff0b,transparent 42%,#a3feff08 42.2%,transparent 65%);box-shadow:inset 0 0 95px #0003;user-select:none}
+.glass #archive{display:block;left:20px;top:20px;width:248px;padding:22px 17px;bottom:20px;pointer-events:none;background:linear-gradient(150deg,#19415a77,#031526a6);border-top:2px solid #85ecff}
+.glass #archive h2{font:30px Georgia;margin:10px 0 6px}
+#archive p{font:13px/1.55 Arial;color:#b0cedc;margin:6px 0}
+#archive small,.glass #readout,.glass #tag,.glass #detail small{font:11px monospace;letter-spacing:1.3px;color:#98f4ff}
+#archive section{margin-top:90px;border-top:var(--edge);padding-top:15px}
+#lens{width:100%;height:auto;margin:12px 0}
+#archive strong{font:20px Georgia;color:white}
+#legend{position:absolute;bottom:18px;font:12px/2 Arial;color:#c2d9e8}
+#legend i{display:inline-block;width:4px;height:11px;transform:skew(-16deg);margin:0 10px 0 2px;background:#78f6ff;box-shadow:0 0 7px #62ddff}
+#legend i:last-of-type{background:#ffcf88;box-shadow:0 0 7px #ffa34c}
+.glass form{top:149px;left:36px;width:215px;padding:2px 3px 2px 10px}
+.glass input{min-width:0;flex:1;font-size:13px}.glass input::placeholder{color:#b0c9d9}
+.glass #scan,.glass #labels{display:flex;top:auto;bottom:18px;left:288px;right:auto;font:13px Arial;color:#d7f8ff;padding:11px 14px}
+.glass #labels{left:420px}
+.glass #readout{display:block;right:88px;bottom:18px;line-height:37px;padding:0 12px;pointer-events:none}
+.glass .tools{bottom:18px;right:18px}
+.glass #detail{left:20px;top:205px;width:248px;max-height:calc(100% - 224px);padding:16px;background:#061a2bfa;scrollbar-width:thin;font-size:13px}
+.glass #detail h2{font-size:24px}.glass #detail button{font-size:12px;padding:10px}.glass #detail .row{gap:6px;margin-bottom:6px}
+.glass #tag{background:#032034f5;border:1px solid #75f6ff;white-space:nowrap;box-shadow:0 0 18px #02c4ff45}
+.glass dialog{color:#183730}
+.glass:has(#detail:not([hidden])) #archive section,.glass:has(#detail:not([hidden])) #legend{visibility:hidden}
+@media(max-height:690px){#legend{display:none}#lens{width:76%;margin:5px auto}}
+@media(max-width:850px),(max-height:525px){
+.glass header{height:112px}.glass main{height:calc(100dvh - 112px)}
+.glass #archive{left:12px;top:10px;bottom:auto;border:0;background:none;box-shadow:none;backdrop-filter:none;padding:0;width:auto}
+#archive section,#legend,#archive>p,.glass #readout{display:none}
+.glass #archive h2{font-size:19px;margin-top:4px}#archive small{font-size:9px}
+.glass form{top:10px;left:auto;right:10px;width:min(47%,210px)}.glass form button{padding:9px}.glass input{font-size:12px}
+.glass #scan,.glass #labels{bottom:10px;left:10px;font-size:12px;padding:9px}.glass #labels{left:119px}
+.glass .tools{bottom:10px;right:10px;display:flex}.glass .tools button{width:30px;height:30px;padding:4px}
+.glass #detail{width:100%;left:0;bottom:0;top:auto;max-height:38%;padding:12px}
+}
+@media(min-width:851px) and (max-height:750px){#archive section{margin-top:78px}#lens{width:67%;margin:6px auto}#legend{font-size:11px;bottom:8px}#archive section p{line-height:1.25}}
+@media(max-height:630px){#archive section p:last-child{display:none}}

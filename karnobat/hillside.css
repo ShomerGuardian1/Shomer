@@ -1,0 +1,55 @@
+#hillBar,#returnHill,#signal{display:none}
+.hill #archive,.hill #scan,.hill #readout{display:none}
+.hill #hillBar,.hill #signal,.hill #returnHill,.hill #labels,.hill #summer,.hill #notice{display:flex;align-items:center;gap:10px;backdrop-filter:blur(15px);color:#eeffff;background:#021929d9;border:1px solid #aff5ff65;box-shadow:0 4px 22px #05132536;border-radius:6px;padding:12px 15px;font:13px Arial}
+.hill #hillBar{top:20px;right:20px;height:47px}
+.hill #hillBar input{accent-color:#6eebfc;width:96px;cursor:pointer;padding:0}
+.hill #hillBar small{color:#cdfaff}
+.hill #labels{left:auto;right:20px;top:76px;bottom:auto;height:39px}
+.hill #summer{top:124px;right:20px}
+.hill form{top:20px;left:20px;width:238px;height:47px;background:#021929e8}
+.hill #signal,.hill #returnHill{left:50%;bottom:25px;transform:translateX(-50%);white-space:nowrap;pointer-events:none;letter-spacing:.3px}
+.hill #returnHill{pointer-events:auto;background:#073b4a;color:white;font-weight:600;z-index:3}
+.hill #notice{left:20px;right:auto;bottom:20px;font-size:11px;padding:9px 12px}
+.hill #detail{top:84px;max-height:calc(100% - 160px);width:min(305px,35vw)}
+.hill #view{background:#082131}
+.hill.landed #hillBar,.hill.landed #labels,.hill.landed #signal,.hill:has(#returnHill:not([hidden])) #signal{display:none}
+.hill.landed #summer{top:20px}
+.hill #tag{z-index:4}
+.hill #returnHill:hover{background:#0b5466}
+@media(max-width:1060px){header{gap:7px;padding:0 1.5%}nav button{padding:11px 9px}h1{font-size:23px}.hill #notice{bottom:2px;padding:4px;font-size:9px}.hill #signal,.hill #returnHill{bottom:32px}}
+@media(max-width:850px),(max-height:525px){
+nav button{font-size:12px;padding:8px 4px}.hill form{width:45%;top:9px;left:9px;height:40px}
+.hill #hillBar{width:48%;right:9px;top:9px;height:40px;padding:5px 9px;gap:4px}
+.hill #hillBar small{font-size:9px;letter-spacing:.4px}.hill #hillBar input{min-width:38px;width:100%}
+.hill #summer,.hill.landed #summer{top:57px;right:9px;padding:9px;font-size:11px}
+.hill #labels{left:9px;right:auto;top:57px;padding:8px;font-size:11px;height:33px}
+.hill #signal{bottom:60px;font-size:12px}
+.hill #returnHill{top:9px;right:9px;bottom:auto;left:auto;transform:none;height:40px;font-size:12px}
+.hill:has(#returnHill:not([hidden])) #hillBar{display:none}
+.hill #detail{width:100%;top:auto;bottom:0;max-height:35%;left:0}
+.hill #notice{max-width:61%;line-height:1.3}
+.hill.landed .tools{bottom:37%}
+}
+.hill #tag{max-width:95vw}
+@media(max-width:450px){nav button{font-size:11px;padding:6px 3px}.hill #hillBar small{white-space:nowrap}.hill header h1{font-size:clamp(15px,4.7vw,20px)}}
+.hill #signal{pointer-events:auto;padding:6px 8px;gap:5px}
+.hill #signal span{margin:0 6px;color:#bcffd4}
+.hill #signal button,.angles button{display:inline-flex;align-items:center;gap:6px;color:#eaffff;background:#10394b;border:1px solid #a9efff45;border-radius:5px;font:13px monospace;padding:5px 8px}
+.hill #signal img{width:28px;height:28px;object-fit:cover;border-radius:3px}
+.hill #signal button:hover,.angles button:hover,.angles [aria-pressed=true]{background:#1d6069;border-color:#bcffd4}
+#detail .realPhoto{display:block;position:relative;padding:0;width:100%;background:#06141c;margin:8px 0}
+#detail .realPhoto img{display:block;width:100%;height:min(26vh,240px);max-height:240px;object-fit:contain}
+.realPhoto span{position:absolute;bottom:6px;right:6px;color:white;background:#001724df;font:12px Arial;padding:5px;border-radius:4px}
+.angles{display:flex;gap:5px;flex-wrap:wrap}
+.byline{margin:7px 0;font-size:12px}.byline a{color:inherit}
+@media(min-width:851px){.hill #detail:has(.arrival){width:min(362px,38vw)}}
+@media(max-width:650px){.hill #signal img{display:none}.hill #signal button{padding:9px 6px}.hill #signal span{margin:0 2px}#detail .realPhoto img{height:18vh}}
+
+#boot{pointer-events:none;top:45%;left:50%;transform:translate(-50%,-50%);background:#052535ed;padding:14px 22px;border-radius:6px;color:#eaffff;white-space:nowrap}
+#view{touch-action:none;overscroll-behavior:contain}
+@media(pointer:coarse),(max-width:850px){
+ .hill #signal,.hill #returnHill,.hill #hillBar,.hill #labels,.hill #summer,.hill #notice{backdrop-filter:none}
+ #query,#num{font-size:16px}
+ .hill #signal button{min-height:38px}
+ #detail{overscroll-behavior:contain}
+}
